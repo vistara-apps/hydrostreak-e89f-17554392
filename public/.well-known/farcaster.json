@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "HydroStreak is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://e89f558a-618b-4f02-8c1a-14222169da91.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://e89f558a618b4f028c1a14222169da91-84oa-1ii2ol4n0-vistara.vercel.app",
+    "splashImageUrl": "https://e89f558a618b4f028c1a14222169da91-84oa-1ii2ol4n0-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://e89f558a618b4f028c1a14222169da91-84oa-1ii2ol4n0-vistara.vercel.app/image.png",
     "tagline": "HydroStreak",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://e89f558a618b4f028c1a14222169da91-84oa-1ii2ol4n0-vistara.vercel.app/screenshot.png",
+      "https://e89f558a618b4f028c1a14222169da91-84oa-1ii2ol4n0-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://e89f558a-618b-4f02-8c1a-14222169da91.vistara.dev/api/webhook"
+    "webhookUrl": "https://e89f558a618b4f028c1a14222169da91-84oa-1ii2ol4n0-vistara.vercel.app/api/webhook"
   }
 }
