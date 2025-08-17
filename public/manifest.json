@@ -1,0 +1,14 @@
+{
+  "name": "HydroStreak",
+  "description": "HydroStreak is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://e89f558a-618b-4f02-8c1a-14222169da91.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "HydroStreak",
+      "description": "HydroStreak is a Base Mini App built with Zara.",
+      "url": "https://e89f558a-618b-4f02-8c1a-14222169da91.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 198 92% 52%;
+    --accent: 48 100% 50%;
+    --bg: 210 36% 98%;
+    --surface: 210 36% 100%;
+    --text-default: 210 23% 16%;
+    --text-muted: 210 15% 42%;
+    --border: 210 23% 90%;
+  }
+  
+  body {
+    @apply bg-bg text-text-default;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg transition-all duration-150 font-semibold shadow-card;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface border border-border hover:bg-border/20 text-text-default px-4 py-2 rounded-md transition-all duration-150;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg p-6 shadow-card;
+  }
+  
+  .display {
+    @apply text-4xl font-bold;
+  }
+  
+  .heading {
+    @apply text-2xl font-semibold;
+  }
+  
+  .body {
+    @apply text-base leading-7;
+  }
+  
+  .caption {
+    @apply text-sm font-medium leading-none;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
